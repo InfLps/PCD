@@ -120,3 +120,7 @@ This project is continuously evolving, and contributions are incredibly welcome!
 
 # Acknowledgments:
  * [Google GSON](https://github.com/google/gson): For handling the .pcdproj file serialization.
+
+#LEGAL DISCLAIMER:
+>[!WARNING]
+> Unauthorized redistribution of this software on any monetizable app marketplace (including, but not limited to, Google Play) is strictly prohibited. Any modification, removal, or alteration of the original attribution or copyright notice is likewise prohibited. Violation of these terms may result in legal action.
